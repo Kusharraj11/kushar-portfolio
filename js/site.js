@@ -124,7 +124,7 @@
   /* ---------- Hero: role rotator + cursor spotlight ---------- */
   var rot = $("#rotator");
   if (rot && !reduceMotion) {
-    var words = ["web interfaces", "browser games", "GenAI services", "backend APIs", "CI/CD pipelines"], i = 0;
+    var words = ["AI-assisted tools", "LLM workflows", "test automation", "Python APIs", "CI/CD pipelines"], i = 0;
     rot.style.transition = "opacity .35s, transform .35s";
     setInterval(function () {
       if (document.hidden) return;
